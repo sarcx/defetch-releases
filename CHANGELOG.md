@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.22.0 — 2026-11-28
+
+- Browse and download the swarm's files on the TV
+
 ## v0.21.1 — 2026-11-28
 
 - Keep the TV app's relay setting across restarts

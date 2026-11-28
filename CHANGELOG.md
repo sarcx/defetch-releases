@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.21.1 — 2026-11-28
+
+- Keep the TV app's relay setting across restarts
+- Build the macOS binary on macOS 15
+
 ## v0.21.0 — 2026-10-27
 
 - Add an Upgrade button to the Android TV app

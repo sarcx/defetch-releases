@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.23.0 — 2026-11-28
+
+- Give the TV app cinema mode, on by default
+
 ## v0.22.0 — 2026-11-28
 
 - Browse and download the swarm's files on the TV

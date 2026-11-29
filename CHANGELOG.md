@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.26.0 — 2026-11-29
+
+- Show series in Stremio, one entry each
+
 ## v0.25.0 — 2026-11-29
 
 - List the Stremio catalog's films by their IMDb id

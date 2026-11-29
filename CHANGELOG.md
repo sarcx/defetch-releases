@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.24.0 — 2026-11-29
+
+- Show film posters in the Stremio catalog
+
 ## v0.23.0 — 2026-11-28
 
 - Give the TV app cinema mode, on by default

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.27.0 — 2026-11-29
+
+- Refresh the shared files in the background, gently
+
 ## v0.26.0 — 2026-11-29
 
 - Show series in Stremio, one entry each

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.25.0 — 2026-11-29
+
+- List the Stremio catalog's films by their IMDb id
+
 ## v0.24.0 — 2026-11-29
 
 - Show film posters in the Stremio catalog

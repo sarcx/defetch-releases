@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.29.0 — 2026-12-05
+
+- Share each peer's film lookups with its file list
+
 ## v0.28.0 — 2026-12-05
 
 - Show films with poster and details in cinema mode

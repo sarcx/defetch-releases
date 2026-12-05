@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.30.0 — 2026-12-05
+
+- Download a whole collection, a few files at a time
+
 ## v0.29.0 — 2026-12-05
 
 - Share each peer's film lookups with its file list

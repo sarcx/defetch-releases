@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.28.0 — 2026-12-05
+
+- Show films with poster and details in cinema mode
+
 ## v0.27.0 — 2026-11-29
 
 - Refresh the shared files in the background, gently

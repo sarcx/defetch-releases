@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.31.0 — 2026-12-06
+
+- Save TV downloads where other apps can see them
+
 ## v0.30.0 — 2026-12-05
 
 - Download a whole collection, a few files at a time

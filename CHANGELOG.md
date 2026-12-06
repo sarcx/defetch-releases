@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.32.0 — 2026-12-06
+
+- Open the TV app on the file list
+
 ## v0.31.0 — 2026-12-06
 
 - Save TV downloads where other apps can see them

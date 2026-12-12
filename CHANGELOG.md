@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.35.0 — 2026-12-12
+
+- Let players on the TV find downloads by themselves
+
 ## v0.34.0 — 2026-12-12
 
 - Ship one TV app per kind of chip

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.33.0 — 2026-12-12
+
+- Share downloads with other players over WebDAV
+
 ## v0.32.0 — 2026-12-06
 
 - Open the TV app on the file list

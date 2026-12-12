@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.38.0 — 2026-12-12
+
+- Show the TV's files as a grid of boxes
+
 ## v0.37.0 — 2026-12-12
 
 - Move cinema mode and downloads at once to Settings

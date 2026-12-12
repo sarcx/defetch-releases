@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.41.0 — 2026-12-12
+
+- Recognise series named with a franchise ahead
+
 ## v0.40.0 — 2026-12-12
 
 - Add quick jumps to the top and end of the TV's grid

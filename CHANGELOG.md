@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.39.0 — 2026-12-12
+
+- Show only upright posters in the TV's file grid
+
 ## v0.38.0 — 2026-12-12
 
 - Show the TV's files as a grid of boxes

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.40.0 — 2026-12-12
+
+- Add quick jumps to the top and end of the TV's grid
+
 ## v0.39.0 — 2026-12-12
 
 - Show only upright posters in the TV's file grid

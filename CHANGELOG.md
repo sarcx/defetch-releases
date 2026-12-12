@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.0 — 2026-12-12
+
+- Ship one TV app per kind of chip
+
 ## v0.33.0 — 2026-12-12
 
 - Share downloads with other players over WebDAV

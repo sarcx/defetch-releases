@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.36.0 — 2026-12-12
+
+- Add a switch for the media server
+
 ## v0.35.0 — 2026-12-12
 
 - Let players on the TV find downloads by themselves

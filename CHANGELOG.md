@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.0 — 2026-12-12
+
+- Recognise spelled-out episodes and dubbed series
+
 ## v0.41.0 — 2026-12-12
 
 - Recognise series named with a franchise ahead

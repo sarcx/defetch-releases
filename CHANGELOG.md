@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.37.0 — 2026-12-12
+
+- Move cinema mode and downloads at once to Settings
+
 ## v0.36.0 — 2026-12-12
 
 - Add a switch for the media server

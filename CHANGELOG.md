@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.45.0 — 2026-12-13
+
+- Recognise more ways of naming episodes
+
 ## v0.44.0 — 2026-12-13
 
 - Match a series by any year it ran

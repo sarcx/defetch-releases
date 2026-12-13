@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.43.0 — 2026-12-13
+
+- Make the focused button on the TV stand out
+
 ## v0.42.0 — 2026-12-12
 
 - Recognise spelled-out episodes and dubbed series

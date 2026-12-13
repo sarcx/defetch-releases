@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.44.0 — 2026-12-13
+
+- Match a series by any year it ran
+
 ## v0.43.0 — 2026-12-13
 
 - Make the focused button on the TV stand out

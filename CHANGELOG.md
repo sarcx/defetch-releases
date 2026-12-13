@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.46.0 — 2026-12-13
+
+- Recognise more episode names and frame what the remote is on
+
 ## v0.45.0 — 2026-12-13
 
 - Recognise more ways of naming episodes

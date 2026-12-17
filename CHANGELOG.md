@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.47.0 — 2026-12-18
+
+- Mark files in a format the TV cannot decode in hardware
+
 ## v0.46.0 — 2026-12-13
 
 - Recognise more episode names and frame what the remote is on

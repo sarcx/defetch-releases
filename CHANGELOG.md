@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.49.0 — 2026-12-19
+
+- Keep the media server on the same port across restarts
+
 ## v0.48.0 — 2026-12-19
 
 - Show download progress on the file and a Downloads folder in the media server

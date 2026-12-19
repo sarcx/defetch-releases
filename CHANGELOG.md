@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.48.0 — 2026-12-19
+
+- Show download progress on the file and a Downloads folder in the media server
+
 ## v0.47.0 — 2026-12-18
 
 - Mark files in a format the TV cannot decode in hardware

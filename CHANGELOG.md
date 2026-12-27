@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.50.0 — 2026-12-27
+
+- Find or ask for a relay on a computer's first start
+
 ## v0.49.0 — 2026-12-19
 
 - Keep the media server on the same port across restarts

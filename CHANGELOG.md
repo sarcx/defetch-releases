@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.51.0 — 2026-12-28
+
+- Show the shared folder in the TV app's settings
+
 ## v0.50.0 — 2026-12-27
 
 - Find or ask for a relay on a computer's first start

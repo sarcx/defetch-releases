@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.52.0 — 2026-12-30
+
+- Stop a download picked by mistake, on the TV and with the stop command
+
 ## v0.51.0 — 2026-12-28
 
 - Show the shared folder in the TV app's settings

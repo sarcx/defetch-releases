@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.53.0 — 2026-12-30
+
+- Read the shared files in the background at start
+
 ## v0.52.0 — 2026-12-30
 
 - Stop a download picked by mistake, on the TV and with the stop command

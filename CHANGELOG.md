@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.55.0 — 2026-12-30
+
+- Keep a torrent's title when an old peer lists it
+
 ## v0.54.0 — 2026-12-30
 
 - Find torrent files by the .torrent's own name

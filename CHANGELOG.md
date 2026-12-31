@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.57.0 — 2026-12-31
+
+- Show the shared folder's path in a smaller font
+
 ## v0.56.0 — 2026-12-31
 
 - Add an Add to Stremio button to the TV app's settings

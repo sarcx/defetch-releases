@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.56.0 — 2026-12-31
+
+- Add an Add to Stremio button to the TV app's settings
+
 ## v0.55.0 — 2026-12-30
 
 - Keep a torrent's title when an old peer lists it
